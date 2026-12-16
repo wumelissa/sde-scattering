@@ -1,0 +1,33 @@
+
+{
+  "Db": 7e-7,
+  "dt": 1e-6,
+  "ntpts": 90000,
+
+  "g": 0.01,
+  "n_in": 1.0,
+  "mua": 0.005,
+  "mus_p": 0.99,    
+  "wv": 0.000785,
+
+  "total_pls": 1000,
+  "pl_counts": [1000],
+
+  "mean": 0.08,
+  "spreads": [0.00010845, 0.00022021, 0.00035121, 0.00049419, 0.00064514,
+       0.00080161, 0.00096209, 0.00112559],
+  "phase_diffusion_dist": "gamma",
+
+  "B": 1000,
+  "seed": 1995,
+  "seed_paths": 1995,
+  "seed_boot": 8225,
+  "phase_seed_start": 1995,
+  "n_phase_seeds": 1,
+
+  "max_workers": 20,
+  "chunk_size": 1000,
+  "batch_size": 20,
+
+  "output_dir": "./long_sim_vary_std_gamma"
+}

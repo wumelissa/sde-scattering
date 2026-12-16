@@ -1,0 +1,32 @@
+
+{
+  "Db": 7e-7,
+  "dt": 1e-6,
+  "ntpts": 400,
+
+  "rho_arr": [10, 15, 20, 25, 30, 35, 40, 45],
+
+  "g": 0.01,
+  "n_in": 1.0,
+  "mua": 0.005,
+  "mus_p": 0.99,
+  "wv": 0.000785,
+
+  "total_pls": 1000,
+  "pl_counts": [1000],
+
+  "modes": ["SP","MP"],
+
+  "B": 10000,
+  "seed": 1995,
+  "seed_paths": 1995,
+  "seed_boot": 8225,
+  "phase_seed_start": 1995,
+  "n_phase_seeds": 1,
+
+  "max_workers": 20,
+  "chunk_size": 1000,
+  "batch_size": 20,
+
+  "output_dir": "./simulations_fig8"
+}
